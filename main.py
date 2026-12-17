@@ -2,6 +2,9 @@
 """Inspired-by Libre kitchen perfume: lavender heart, warm vanilla base."""
 # Grams for a 30g bottle, beginner order: base first, citrus last.
 # An original take on the public notes, never the proprietary formula.
+# Lavender appears twice in the notes, so it carries top and heart.
+# Fourteen dark days let the vanilla and cedar stop shouting.
+# A kitchen scale in grams beats drops for a first-time maker.
 import os
 from pathlib import Path
 TEXT = (
